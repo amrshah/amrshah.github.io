@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Education Consultancy Platform | Business & Partnership Proposal</title>
+<meta name="description" content="A business proposal and interactive financial planning calculator for an education consultancy platform.">
+<style>
+:root{--ink:#14213d;--muted:#65738b;--line:#e5eaf1;--paper:#f5f7fb;--white:#fff;--blue:#315ee8;--teal:#0f9b83;--gold:#b7791f;--soft:#eef3ff;--green:#e9f8f3;--shadow:0 12px 36px rgba(22,38,70,.07)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Arial,sans-serif}a{color:var(--blue)}.wrap{max-width:1120px;margin:auto;padding:28px 22px 70px}.top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:28px}.brand{font-weight:800;letter-spacing:-.03em}.brand span{color:var(--blue)}.pill{font-size:12px;border:1px solid var(--line);padding:6px 11px;border-radius:30px;background:#fff;color:var(--muted)}.hero{background:linear-gradient(125deg,#14213d,#263e78 70%,#315ee8);color:#fff;border-radius:24px;padding:42px;box-shadow:var(--shadow);position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:300px;height:300px;border:1px solid #ffffff25;border-radius:50%;right:-70px;top:-140px;box-shadow:0 0 0 35px #ffffff0c,0 0 0 75px #ffffff09}.eyebrow{text-transform:uppercase;letter-spacing:.13em;font-size:11px;font-weight:800;color:#c7d5ff}.hero h1{font-size:clamp(32px,5vw,52px);line-height:1.08;letter-spacing:-.045em;max-width:760px;margin:12px 0}.hero p{color:#dbe5ff;max-width:720px;font-size:17px}.hero .pill{display:inline-block;background:#ffffff16;color:#fff;border-color:#ffffff35}.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.btn{border:0;border-radius:10px;padding:11px 16px;font-weight:750;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}.btn.primary{background:#fff;color:#1d3471}.btn.ghost{background:#ffffff17;color:#fff;border:1px solid #ffffff45}.section{margin-top:42px}.section-head{display:flex;justify-content:space-between;gap:20px;align-items:end;margin-bottom:18px}.section h2{font-size:27px;letter-spacing:-.035em;line-height:1.2;margin:0}.section-head p{margin:6px 0 0;color:var(--muted);max-width:680px}.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}.card{background:var(--white);border:1px solid var(--line);border-radius:17px;padding:22px;box-shadow:var(--shadow)}.span6{grid-column:span 6}.span4{grid-column:span 4}.span8{grid-column:span 8}.span12{grid-column:span 12}.card h3{margin:0 0 8px;font-size:19px;letter-spacing:-.02em}.muted{color:var(--muted)}.price{font-size:36px;font-weight:850;letter-spacing:-.05em;margin:8px 0}.price small{font-size:13px;font-weight:600;letter-spacing:0;color:var(--muted)}.tag{display:inline-block;font-size:11px;font-weight:800;padding:5px 9px;border-radius:20px;background:var(--soft);color:var(--blue)}.tag.green{background:var(--green);color:#08765f}.list{padding-left:19px;margin:12px 0}.list li{margin:6px 0}.note{padding:14px 16px;background:#fff8e8;border:1px solid #f3e2b9;border-radius:12px;color:#76551a;font-size:13px}.good{background:var(--green);border:1px solid #ccefe3;color:#126b58}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.step{background:#fff;border:1px solid var(--line);border-radius:13px;padding:16px}.step b{display:block;margin-bottom:5px}.num{display:inline-grid;place-items:center;width:27px;height:27px;background:var(--soft);color:var(--blue);border-radius:50%;font-size:12px;font-weight:800;margin-bottom:10px}table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:11px 9px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.07em}td:last-child,th:last-child{text-align:right}.calc{background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);overflow:hidden}.calc-top{padding:24px;background:#f9fbff;border-bottom:1px solid var(--line)}.calc-body{padding:24px}.inputs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.field label{display:block;font-size:12px;font-weight:750;color:var(--muted);margin-bottom:6px}.field input{width:100%;border:1px solid #d8dfeb;border-radius:9px;padding:10px 11px;font:inherit;color:var(--ink);background:#fff}.field input:focus{outline:2px solid #b8c8ff;border-color:var(--blue)}.hint{font-size:11px;color:var(--muted);margin-top:4px}.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:20px 0}.kpi{padding:15px;border:1px solid var(--line);border-radius:13px;background:#fff}.kpi small{display:block;color:var(--muted);font-size:11px;font-weight:750}.kpi strong{font-size:25px;letter-spacing:-.04em}.kpi em{font-style:normal;font-size:11px;color:var(--muted);display:block}.chart{display:flex;align-items:end;gap:7px;height:170px;padding:12px 2px 24px;border-bottom:1px solid var(--line);overflow-x:auto}.bar-group{min-width:38px;flex:1;display:flex;align-items:center;justify-content:end;flex-direction:column;height:100%;gap:4px}.bar{width:75%;min-height:2px;border-radius:5px 5px 1px 1px;background:var(--blue)}.bar.loss{background:#d97757}.bar-label{font-size:10px;color:var(--muted)}.legend{display:flex;gap:15px;font-size:11px;color:var(--muted);margin:10px 0}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;background:var(--blue)}.dot.cost{background:#aab4c4}.dot.profit{background:var(--teal)}.scenario{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.scenario button{background:#fff;border:1px solid var(--line);padding:8px 12px;border-radius:30px;cursor:pointer;color:var(--muted);font-weight:700}.scenario button.active{background:var(--soft);border-color:#b8c8ff;color:var(--blue)}.split{display:grid;grid-template-columns:1.15fr .85fr;gap:16px}.footer{margin-top:42px;padding:22px 0;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}.small{font-size:12px;color:var(--muted)}.currency{font-size:12px;color:var(--muted)}.table-scroll{overflow-x:auto}.month-inputs{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-top:10px}.month-inputs .field input{padding:8px}.callout{padding:18px;border-radius:14px;background:#f0f5ff;border:1px solid #dbe5ff}.callout strong{color:#2449b7}
+@media(max-width:760px){.wrap{padding:16px 14px 50px}.hero{padding:28px 22px}.span6,.span4,.span8{grid-column:span 12}.steps{grid-template-columns:repeat(2,1fr)}.inputs{grid-template-columns:repeat(2,1fr)}.kpis{grid-template-columns:repeat(2,1fr)}.split{grid-template-columns:1fr}.month-inputs{grid-template-columns:repeat(3,1fr)}.section-head{display:block}}
+@media(max-width:420px){.inputs{grid-template-columns:1fr 1fr}.hero h1{font-size:34px}.steps{grid-template-columns:1fr 1fr}.kpi strong{font-size:21px}}
+@media print{body{background:#fff}.wrap{max-width:none;padding:0}.hero,.card,.calc{box-shadow:none;break-inside:avoid}.hero{print-color-adjust:exact}.hero-actions,.scenario,.field input{display:none}.section{margin-top:24px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><div class="brand">ALAMIA <span>360</span> · CONSULTANCY</div><div class="pill">Business discussion draft · December 2026</div></header>
+<section class="hero">
+<div class="eyebrow">A practical business opportunity</div>
+<h1>Run an education consultancy with less manual work.</h1>
+<p>A shared business platform to organize student enquiries, manage admission applications, keep agents and consultants coordinated, and help teams respond and follow up faster.</p>
+<span class="pill">Prepared for discussion with Fahad · Malaysia</span>
+<div class="hero-actions"><a class="btn primary" href="#calculator">Explore the business calculator ↓</a><button class="btn ghost" onclick="window.print()">Save / print proposal</button></div>
+</section>
+
+<section class="section">
+<div class="section-head"><div><h2>What the business will offer</h2><p>One place for the everyday work of an education consultancy, from the first enquiry through to an admission decision.</p></div></div>
+<div class="grid">
+<div class="card span4"><span class="tag">01 · Enquiries</span><h3>Capture and organize leads</h3><p class="muted">Bring enquiries from email, WhatsApp and web forms into an organized list. Keep each student's background, interests and next steps together.</p></div>
+<div class="card span4"><span class="tag">02 · Student journey</span><h3>Manage admission cases</h3><p class="muted">Track preferred countries, universities, courses, documents, applications, deadlines and decisions without losing details in scattered chats.</p></div>
+<div class="card span4"><span class="tag">03 · Daily communication</span><h3>Respond and follow up faster</h3><p class="muted">Prepare replies, reminders and document requests. A team member reviews and approves messages before they are sent.</p></div>
+<div class="card span4"><span class="tag">04 · Teamwork</span><h3>Keep everyone aligned</h3><p class="muted">Assign students and tasks to team members, see what is waiting, and keep a clear record of progress.</p></div>
+<div class="card span4"><span class="tag">05 · Knowledge</span><h3>Find answers quickly</h3><p class="muted">Keep university information, course details, brochures and frequently used answers available to the team.</p></div>
+<div class="card span4"><span class="tag">06 · Growth</span><h3>Serve more students</h3><p class="muted">Give each consultancy its own workspace and let independent businesses work together on selected admission cases when needed.</p></div>
+</div>
+</section>
+
+<section class="section">
+<div class="section-head"><div><h2>Two ways to work together</h2><p>The first option is a paid development engagement. The second is a longer-term product partnership with shared commercial upside.</p></div></div>
+<div class="grid">
+<div class="card span6"><span class="tag">Option A · Freelance / client project</span><h3>Build it for Fahad's consultancy</h3><div class="price">$9,500 <small>indicative one-time project fee</small></div><ul class="list"><li>Fahad commissions the agreed first release for his consultancy.</li><li>Milestone payments: 40% start, 30% working release, 30% handover and acceptance.</li><li>Fahad receives use of the delivered business platform for his agreed team.</li><li>No share of future public product profits.</li><li>Ongoing support, hosting and third-party usage are charged separately.</li></ul><p class="small">This is a preliminary commercial figure from the earlier discussion. Final scope and price should be agreed before signing.</p></div>
+<div class="card span6"><span class="tag green">Option B · Product partnership</span><h3>Build and grow a product together</h3><div class="price">$3,000 <small>initial product contribution</small></div><ul class="list"><li>Fahad contributes domain knowledge, real-world validation, product feedback and market introductions.</li><li>The product is developed for multiple independent education consultancies, not only one business.</li><li>Fahad receives partner access for his own agreed use.</li><li>Proposed 20% of distributable product profit to Fahad and 80% to the product operator.</li><li>Profit is calculated after agreed operating costs, reserves and recovery of the initial $500 cash development budget.</li></ul><p class="small">The contribution is not a purchase of company shares or ownership of the underlying product. Partnership duration, duties and exit terms require a written agreement.</p></div>
+</div>
+<div class="note" style="margin-top:14px"><strong>Important distinction:</strong> The estimated $500 is a lean cash budget for the first release when development is handled directly with AI assistance and existing resources. It is not the value of the work or a promise that all future work will cost only $500. The freelance fee is a commercial project price, not a reimbursement of development expenses.</div>
+</section>
+
+<section class="section">
+<div class="section-head"><div><h2>How Fahad's agent network fits in</h2><p>Agents do not have to subscribe to the product for Fahad to work with them on university admissions.</p></div></div>
+<div class="grid">
+<div class="card span6"><span class="tag green">A · Product referral</span><h3>Kamal joins as a paying customer</h3><p class="muted">Fahad introduces Kamal to the platform. Kamal subscribes and gets his own independent business workspace, students, staff, messages and records. Fahad receives referral attribution, but does not automatically see Kamal's business information.</p><div class="callout"><strong>Commercial result:</strong> A new product customer and recurring subscription revenue.</div></div>
+<div class="card span6"><span class="tag">B · Admissions collaboration</span><h3>Zeeshan works with Fahad without subscribing</h3><p class="muted">Fahad records Zeeshan as an external agent in Fahad's own workspace, opens a student admission case, and coordinates the work. Zeeshan can continue using WhatsApp, email or spreadsheets. No product account or subscription is required.</p><div class="callout"><strong>Commercial result:</strong> Fahad can continue generating university admissions through his agent network without requiring every agent to adopt the product.</div></div>
+<div class="card span12"><h3>If Zeeshan later subscribes</h3><p class="muted">Zeeshan gets his own separate workspace. Fahad and Zeeshan can then choose to collaborate on specific cases through the product. Their businesses and private student records remain separate. A person can be both an external admissions contact and a product customer; those relationships are tracked separately.</p></div>
+</div>
+</section>
+
+<section class="section">
+<div class="section-head"><div><h2>Lean launch budget</h2><p>Keep the first release focused, use existing resources and only add paid services when customer demand requires them.</p></div></div>
+<div class="grid">
+<div class="card span6"><h3>Initial cash development budget</h3><div class="price">$500 <small>target, one-time</small></div><table><tr><td>First release and core workflows</td><td>$250</td></tr><tr><td>Connections to everyday business tools</td><td>$75</td></tr><tr><td>Testing, launch and protection</td><td>$75</td></tr><tr><td>Contingency</td><td>$100</td></tr><tr><th>Target total</th><th>$500</th></tr></table><p class="small">Assumes direct AI-assisted development and reuse of existing resources. Founder time is not included in this cash budget.</p></div>
+<div class="card span6"><h3>Target monthly running costs</h3><div class="price">$55 <small>fixed monthly target</small></div><table><tr><td>Shared hosting and backups</td><td>$20</td></tr><tr><td>Routine AI allowance</td><td>$30</td></tr><tr><td>Domain and miscellaneous</td><td>$5</td></tr><tr><th>Fixed monthly target</th><th>$55</th></tr><tr><td>Additional usage per active customer</td><td>$3–8</td></tr></table><p class="small">Planning targets only. Assumes existing hosting capacity is available. Actual messaging, AI and storage usage must be measured and capped.</p></div>
+</div>
+</section>
+
+<section class="section">
+<div class="section-head"><div><h2>Simple subscription plans</h2><p>Illustrative monthly prices in US dollars. Customers pay for the business workspace; unusually high usage and special services can be charged separately.</p></div></div>
+<div class="grid">
+<div class="card span4"><span class="tag">Starter</span><div class="price">$39 <small>/ month</small></div><p class="muted">For an independent agent or small consultancy.</p><ul class="list"><li>One business workspace</li><li>Student and enquiry tracking</li><li>Basic follow-ups</li><li>Controlled AI assistance</li></ul></div>
+<div class="card span4"><span class="tag green">Professional</span><div class="price">$79 <small>/ month</small></div><p class="muted">For a growing consultancy with regular student activity.</p><ul class="list"><li>Everything in Starter</li><li>More team capacity</li><li>Admission workflow tracking</li><li>More assistance and reporting</li></ul></div>
+<div class="card span4"><span class="tag">Business</span><div class="price">$149 <small>/ month</small></div><p class="muted">For a multi-consultant agency.</p><ul class="list"><li>Everything in Professional</li><li>Expanded team access</li><li>More workflow capacity</li><li>Priority support options</li></ul></div>
+</div>
+<p class="small">One-time onboarding and setup can be priced at $49–149 depending on the work required. These are proposed prices for validation, not confirmed market rates.</p>
+</section>
+
+<section class="section" id="calculator">
+<div class="section-head"><div><h2>Interactive business calculator</h2><p>Change the assumptions to explore customer growth, sales, running costs and the cash the business could generate. All figures are illustrative and editable.</p></div></div>
+<div class="calc">
+<div class="calc-top">
+<strong>Choose a planning case</strong>
+<div class="scenario"><button class="active" data-case="cautious">Cautious</button><button data-case="base">Working target</button><button data-case="growth">Faster growth</button></div>
+<div class="small">These are planning scenarios, not guaranteed customer numbers.</div>
+</div>
+<div class="calc-body">
+<div class="inputs">
+<div class="field"><label for="avgPrice">Average subscription per customer / month ($)</label><input id="avgPrice" type="number" min="1" value="79"></div>
+<div class="field"><label for="setupFee">Average onboarding fee per new customer ($)</label><input id="setupFee" type="number" min="0" value="99"></div>
+<div class="field"><label for="fixed">Fixed monthly running costs ($)</label><input id="fixed" type="number" min="0" value="55"></div>
+<div class="field"><label for="variable">Extra monthly cost per active customer ($)</label><input id="variable" type="number" min="0" value="5"></div>
+<div class="field"><label for="churn">Monthly customer loss (%)</label><input id="churn" type="number" min="0" max="100" step=".5" value="2"></div>
+<div class="field"><label for="launchCost">Initial launch cash budget ($)</label><input id="launchCost" type="number" min="0" value="500"></div>
+<div class="field"><label for="share">Fahad's proposed share of distributable profit (%)</label><input id="share" type="number" min="0" max="100" value="20"></div>
+<div class="field"><label for="reserve">Monthly profit kept in the business (%)</label><input id="reserve" type="number" min="0" max="100" value="10"></div>
+<div class="field"><label for="partnerContribution">Initial partner contribution ($)</label><input id="partnerContribution" type="number" min="0" value="3000"></div>
+</div>
+<div style="margin-top:22px"><strong>New paying customers acquired each month</strong><p class="small">Edit the expected number of new subscriptions. The first month includes the initial pilot customer only if it is a paying subscription.</p><div class="month-inputs" id="monthInputs"></div></div>
+<div class="kpis">
+<div class="kpi"><small>12-MONTH REVENUE</small><strong id="kRevenue">$0</strong><em>Subscriptions + onboarding</em></div>
+<div class="kpi"><small>12-MONTH OPERATING PROFIT</small><strong id="kProfit">$0</strong><em>Before launch budget</em></div>
+<div class="kpi"><small>MONTH 12 RECURRING REVENUE</small><strong id="kMrr">$0</strong><em>Monthly subscriptions only</em></div>
+<div class="kpi"><small>BREAK-EVEN CUSTOMERS</small><strong id="kBreak">0</strong><em>To cover monthly running costs</em></div>
+</div>
+<div class="split">
+<div><h3>Monthly revenue and costs</h3><div class="legend"><span><i class="dot"></i>Revenue</span><span><i class="dot cost"></i>Costs</span><span><i class="dot profit"></i>Operating profit</span></div><div class="chart" id="chart"></div></div>
+<div class="callout"><strong>What the numbers mean</strong><p class="small">Operating profit is subscription and onboarding revenue less estimated running costs. It excludes tax, payment fees, founder salary and unexpected support work.</p><p class="small">The partner share is calculated from positive profit after running costs and the agreed business reserve. The initial launch budget is shown separately in cumulative cash flow. The partner contribution is funding, not sales revenue.</p><div style="border-top:1px solid #dbe5ff;padding-top:10px;margin-top:10px"><div class="small">Estimated cash after launch budget</div><strong id="kCash" style="font-size:25px">$0</strong><div class="small">Operating profit less initial launch budget, plus any partner contribution.</div></div></div>
+</div>
+<div style="margin-top:20px"><h3>12-month projection</h3><div class="table-scroll"><table id="projection"><thead><tr><th>Month</th><th>Active customers</th><th>Revenue</th><th>Running costs</th><th>Operating profit</th><th>Fahad share*</th></tr></thead><tbody></tbody></table></div><p class="small">*Illustrative share after the business reserve, before any other contractual adjustments. A final agreement must define reserves, losses, refunds, taxes, payment charges and profit distribution timing.</p></div>
+</div>
+</div>
+</section>
+
+<section class="section">
+<div class="section-head"><div><h2>What must be agreed before launch</h2><p>These points protect both partners and prevent misunderstandings later.</p></div></div>
+<div class="grid">
+<div class="card span6"><h3>Fahad's contribution</h3><ul class="list"><li>Share real consultancy workflows and recurring problems.</li><li>Review the product regularly and validate it with real work.</li><li>Introduce suitable education agents and potential customers.</li><li>Help test the product and provide timely feedback.</li><li>Clarify what can be represented about City University Malaysia and any university-related arrangements.</li></ul></div>
+<div class="card span6"><h3>Product and business responsibilities</h3><ul class="list"><li>The product operator manages product development, operations and customer service within agreed limits.</li><li>Underlying product materials and reusable work remain with the product operator; the partnership does not automatically grant company shares or source ownership.</li><li>Customer information remains private to each consultancy, with access only where specifically authorized.</li><li>Fahad's university admission earnings remain separate from product subscription revenue.</li><li>Agree the partnership term, profit calculation, payment schedule, responsibilities and exit arrangements in writing.</li></ul></div>
+</div>
+<div class="note" style="margin-top:14px">The platform is an independent business proposal. It should not be presented as endorsed, owned or operated by City University Malaysia unless the university has expressly authorized that representation. Student information and admission documents must only be shared with proper permission.</div>
+</section>
+
+<footer class="footer"><strong>Discussion draft · Not a binding offer</strong><br>All prices, customer targets and expense estimates are planning assumptions for review. Actual results depend on customer demand, pricing acceptance, usage, payment collection and delivery capacity. University-related commissions are not included in the product revenue projections. Prepared for Fahad's review.</footer>
+</div>
+<script>
+const presets={cautious:{new:[1,1,1,1,2,2,2,2,3,3,3,3]},base:{new:[1,2,5,4,5,6,7,8,9,10,11,12]},growth:{new:[1,3,6,7,9,11,13,15,17,19,21,23]}};
+const months=["M1","M2","M3","M4","M5","M6","M7","M8","M9","M10","M11","M12"];
+const $=id=>document.getElementById(id), money=n=>new Intl.NumberFormat("en-US",{style:"currency",currency:"USD",maximumFractionDigits:0}).format(n);
+function makeMonthInputs(vals){$("monthInputs").innerHTML=vals.map((v,i)=>'<div class="field"><label for="n'+i+'">Month '+(i+1)+'</label><input id="n'+i+'" type="number" min="0" max="500" value="'+v+'"></div>').join("");$("monthInputs").querySelectorAll("input").forEach(x=>x.addEventListener("input",calculate))}
+function val(id){return Math.max(0,Number($(id).value)||0)}
+function calculate(){
+ const price=val("avgPrice"),setup=val("setupFee"),fixed=val("fixed"),variable=val("variable"),churn=Math.min(100,val("churn"))/100,launch=val("launchCost"),share=Math.min(100,val("share"))/100,reserve=Math.min(100,val("reserve"))/100,contribution=val("partnerContribution");
+ let active=0,totalRev=0,totalProfit=0,totalShare=0,cumulativeProfit=0,rows=[],bars=[];
+ for(let i=0;i<12;i++){
+  const added=val("n"+i);active=active*(1-churn)+added;
+  const sub=active*price,onboard=added*setup,revenue=sub+onboard,cost=fixed+active*variable,profit=revenue-cost;
+  const beforeRecovery=Math.max(0,cumulativeProfit-launch),afterRecovery=Math.max(0,cumulativeProfit+profit-launch);
+  const newlyDistributable=Math.max(0,afterRecovery-beforeRecovery);
+  const dist=newlyDistributable*(1-reserve),fahad=dist*share;
+  cumulativeProfit+=profit;totalRev+=revenue;totalProfit+=profit;totalShare+=fahad;
+  rows.push({m:months[i],active,revenue,cost,profit,fahad});bars.push({revenue,cost,profit});
+ }
+ const mrr=active*price,breakEven=price>variable?Math.ceil(fixed/(price-variable)):Infinity;
+ $("kRevenue").textContent=money(totalRev);$("kProfit").textContent=money(totalProfit);$("kMrr").textContent=money(mrr);$("kBreak").textContent=Number.isFinite(breakEven)?breakEven:"—";
+ $("kCash").textContent=money(totalProfit-launch+contribution);
+ const tbody=$("projection").querySelector("tbody");
+ tbody.innerHTML=rows.map(r=>'<tr><td>'+r.m+'</td><td>'+r.active.toFixed(1)+'</td><td>'+money(r.revenue)+'</td><td>'+money(r.cost)+'</td><td style="color:'+(r.profit>=0?'#08765f':'#bd573a')+'">'+money(r.profit)+'</td><td>'+money(r.fahad)+'</td></tr>').join("")+'<tr><th>Total / ending</th><th>'+active.toFixed(1)+'</th><th>'+money(totalRev)+'</th><th>—</th><th>'+money(totalProfit)+'</th><th>'+money(totalShare)+'</th></tr>';
+ const max=Math.max(1,...bars.map(b=>Math.max(b.revenue,b.cost,Math.max(0,b.profit))));
+ $("chart").innerHTML=bars.map((b,i)=>'<div class="bar-group"><div class="bar" title="Revenue '+money(b.revenue)+'" style="height:'+Math.max(2,b.revenue/max*100)+'%"></div><div class="bar" title="Costs '+money(b.cost)+'" style="height:'+Math.max(2,b.cost/max*100)+'%;background:#aab4c4"></div><div class="bar-label">'+months[i]+'</div></div>').join("");
+}
+document.querySelectorAll(".scenario button").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".scenario button").forEach(x=>x.classList.remove("active"));b.classList.add("active");makeMonthInputs(presets[b.dataset.case].new);calculate()}));
+document.querySelectorAll(".inputs input").forEach(x=>x.addEventListener("input",calculate));
+makeMonthInputs(presets.base.new);calculate();
+</script>
+</body></html>
