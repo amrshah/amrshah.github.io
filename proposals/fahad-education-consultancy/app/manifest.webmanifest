@@ -1,0 +1,15 @@
+{
+  "id": "./",
+  "name": "Alamia 360 Education Workspace",
+  "short_name": "Alamia 360",
+  "description": "Mobile-first education consultancy workspace demo",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f6f7fb",
+  "theme_color": "#f7f8fc",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
